@@ -44,7 +44,7 @@ Beyond research, I build practical web applications and enjoy turning data into 
 - **🗂️ Agenda Surat Web System** — A web-based official correspondence (incoming/outgoing mail) management system built during my internship at BPKA Aceh, using PHP and MySQL.
 - **🕊️ [Damai Aceh Interaktif](https://github.com/musyarraf/damai-aceh-interaktif)** — An interactive learning web experience about the Helsinki MoU and Aceh's peace history, with a timeline, activities, and evaluation quiz. [Live demo](https://musyarraf.github.io/damai-aceh-interaktif/).
 - **📸 [Instagram Comment Scraper](https://github.com/musyarraf/instagram-comment-scraper)** — A Python CLI tool that collects Instagram comments and threaded replies and exports them to CSV, JSON, and TXT for text analysis.
-- **📓 Artificial Intelligence Coursework** — Jupyter notebooks from my AI courses covering machine learning fundamentals and face verification with DeepFace.
+- **📓 Artificial Intelligence Coursework** — Jupyter notebooks from my AI courses, including [clickbait headline classification](https://github.com/musyarraf/clickbait-headline-classification) and [font recognition](https://github.com/musyarraf/font-recognition).
 
 ### Currently
 
