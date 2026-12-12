@@ -1,6 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E4D3A,100:1B6B4E&height=220&section=header&text=M.%20Fais%20Musyarraf&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Information%20Technology%20Student%20%7C%20Machine%20Learning%20%26%20NLP&descAlignY=58&descSize=16" alt="Header" />
+# Hi, I'm M. Fais Musyarraf 👋
+
+**Information Technology Student** · UIN Ar-Raniry Banda Aceh
+<br/>
+Machine Learning & Natural Language Processing Enthusiast
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=1B6B4E&center=true&vCenter=true&width=620&lines=Sentiment+Analysis+for+the+Acehnese+Language;Building+with+Python%2C+Transformers+%26+the+Web;Turning+Data+into+Useful+Insights" alt="Typing SVG" /></a>
 
@@ -67,17 +71,6 @@ Transformers (BERT) · TF-IDF · Sentiment Analysis · Text Classification
 - **🔤 [Font Recognition](https://github.com/musyarraf/font-recognition)** — Machine-learning notebook recognizing typefaces from images with OpenCV and scikit-learn.
 - **🗂️ Agenda Surat Web System** — A web-based official correspondence (incoming/outgoing mail) management system built during my internship at BPKA Aceh, using PHP and MySQL.
 
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=musyarraf&show_icons=true&hide_border=true&title_color=0E4D3A&icon_color=1B6B4E&text_color=333333" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=musyarraf&layout=compact&hide_border=true&title_color=0E4D3A&text_color=333333" alt="Top Languages" height="165" />
-
-<img src="https://streak-stats.demolab.com?user=musyarraf&hide_border=true&ring=1B6B4E&fire=1B6B4E&currStreakLabel=0E4D3A" alt="GitHub Streak" />
-
-</div>
-
 ### 🌱 Currently
 
 - 📚 Finishing my thesis on Acehnese sentiment analysis
@@ -89,7 +82,5 @@ Transformers (BERT) · TF-IDF · Sentiment Analysis · Text Classification
 <div align="center">
 
 <i>“Technology is best when it brings people together and preserves what matters.”</i>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B6B4E,100:0E4D3A&height=110&section=footer" alt="Footer" />
 
 </div>
