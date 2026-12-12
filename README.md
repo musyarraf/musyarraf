@@ -6,7 +6,7 @@
 <br/>
 Machine Learning & Natural Language Processing Enthusiast
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=1B6B4E&center=true&vCenter=true&width=620&lines=Sentiment+Analysis+for+the+Acehnese+Language;Building+with+Python%2C+Transformers+%26+the+Web;Turning+Data+into+Useful+Insights" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=1B6B4E&center=true&vCenter=true&width=640&lines=Sentiment+Analysis+for+the+Acehnese+Language;Building+TahsinKu+%E2%80%94+Qur%27an+Companion+App+%26+Bot;Python%2C+Transformers%2C+Bots+%26+the+Web;Turning+Data+into+Useful+Insights" alt="Typing SVG" /></a>
 
 <p>
   <img src="https://img.shields.io/badge/Banda%20Aceh-Indonesia-0E4D3A?style=flat-square" alt="Location" />
@@ -22,11 +22,12 @@ Machine Learning & Natural Language Processing Enthusiast
 
 I'm an Information Technology student at **UIN Ar-Raniry Banda Aceh** with a strong interest in **machine learning** and **natural language processing (NLP)**, especially for low-resource languages. My thesis explores cross-domain sentiment analysis of Acehnese-language Instagram comments using transformer-based models.
 
-Beyond research, I build practical web applications and enjoy turning data into useful insights.
+Beyond research, I build practical products people can actually use — web apps, installable PWAs, and Telegram bots — including **TahsinKu**, a free Qur'an companion available as both a web app and a bot.
 
 - 🎓 Studying Information Technology, Faculty of Science and Technology, UIN Ar-Raniry
 - 🔬 Researching sentiment analysis for the Acehnese language
-- 💻 Building web-based information systems
+- 🕌 Building TahsinKu — Qur'an reading, murottal, and recitation practice for everyone, free
+- 💻 Building web-based information systems and Telegram bots
 - 🌱 Always learning — currently deepening my skills in deep learning and NLP
 
 ### 🛠️ Tech Stack
@@ -40,6 +41,7 @@ Beyond research, I build practical web applications and enjoy turning data into 
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/PWA-Installable-1B6B4E?style=flat-square" alt="PWA" />
 </p>
 
 **Machine Learning & NLP**
@@ -53,30 +55,62 @@ Beyond research, I build practical web applications and enjoy turning data into 
   <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
-Transformers (BERT) · TF-IDF · Sentiment Analysis · Text Classification
+Transformers (BERT) · NusaBERT · TF-IDF · Sentiment Analysis · Text Classification · Whisper Speech Recognition
 
-**Tools**
+**Tools & Platforms**
 
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Telegram%20Bot-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram Bot" />
+  <img src="https://img.shields.io/badge/GitHub%20Pages-222222?style=flat-square&logo=githubpages&logoColor=white" alt="GitHub Pages" />
 </p>
 
-### 🚀 Featured Projects
+---
 
-- **🧠 [Cross-Domain Sentiment Analysis of Acehnese Instagram Comments](https://github.com/musyarraf/acehnese-sentiment-analysis)** — Thesis research comparing Logistic Regression, Multinomial Naive Bayes, and NusaBERT, trained on the NusaX-Senti dataset and evaluated on real Instagram comments about Hari Damai Aceh.
-- **🕊️ [Damai Aceh Interaktif](https://github.com/musyarraf/damai-aceh-interaktif)** — An interactive learning web experience about the Helsinki MoU and Aceh's peace history, with a timeline, activities, and evaluation quiz. [Live demo](https://musyarraf.github.io/damai-aceh-interaktif/).
-- **📸 [Instagram Comment Scraper](https://github.com/musyarraf/instagram-comment-scraper)** — A Python CLI tool that collects Instagram comments and threaded replies and exports them to CSV, JSON, and TXT for text analysis.
-- **📰 [Clickbait Headline Classification](https://github.com/musyarraf/clickbait-headline-classification)** — Machine-learning notebook detecting clickbait news headlines with punctuation feature engineering.
+### 🌟 Flagship Project — TahsinKu
+
+A free, all-in-one **Qur'an companion** for Indonesian users, available in two forms:
+
+- **📱 [TahsinKu Web](https://github.com/musyarraf/tahsinku-web)** — Installable PWA (like an APK, no Play Store): read all **114 surahs / 6,236 verses** with Kemenag translation, murottal from 6 reciters including **Mishary Rashid Alafasy** and **Abdurrahman as-Sudais**, in-browser recitation practice with automatic assessment, prayer times, 99 Asmaul Husna with stories, 52 daily duas, complete tajwid lessons, randomized quiz, and khatam tracker.
+  👉 **[🌐 Try it live](https://musyarraf.github.io/tahsinku-web/)**
+- **🕌 [TahsinKu Telegram Bot](https://github.com/musyarraf/tahsinku)** — The bot version: daily verse, verse lookup, full-surah murottal, keyword/theme/meaning-based verse search, daily duas, prayer times, khatam & hafalan tracker, tajwid lessons, quiz, and **AI word-by-word recitation correction** from voice notes (Whisper).
+
+### 🔬 Research & Machine Learning
+
+- **🧠 [Cross-Domain Sentiment Analysis of Acehnese Instagram Comments](https://github.com/musyarraf/acehnese-sentiment-analysis)** — My thesis: comparing TF-IDF Logistic Regression, TF-IDF Multinomial Naive Bayes, and **NusaBERT**, trained on the NusaX-Senti Acehnese dataset and evaluated cross-domain on real Instagram comments about Hari Damai Aceh (macro-F1).
+- **📰 [Clickbait Headline Classification](https://github.com/musyarraf/clickbait-headline-classification)** — Machine-learning notebook detecting clickbait news headlines with punctuation feature engineering (TensorFlow, scikit-learn).
 - **🔤 [Font Recognition](https://github.com/musyarraf/font-recognition)** — Machine-learning notebook recognizing typefaces from images with OpenCV and scikit-learn.
-- **🕌 [Bot Jadwal Sholat](https://github.com/musyarraf/bot-jadwal-sholat)** — A Telegram bot showing daily prayer times for Indonesian cities with the Kemenag calculation method, next-prayer countdown, and reminders.
-- **🕌 [TahsinKu](https://github.com/musyarraf/tahsinku)** — A Telegram bot for reading, listening to, and practicing Qur'an recitation, with murottal from Mishary Rashid Alafasy and Abdurrahman as-Sudais, daily verses, duas, and voice-note recitation practice.
-- **📱 [TahsinKu Web](https://github.com/musyarraf/tahsinku-web)** — The installable PWA version: read all 114 surahs with Kemenag translation, murottal, recitation practice, prayer times, and khatam tracker. [🌐 Live demo](https://musyarraf.github.io/tahsinku-web/)
-- **🗂️ Agenda Surat Web System** — A web-based official correspondence (incoming/outgoing mail) management system built during my internship at BPKA Aceh, using PHP and MySQL.
+
+### 🌐 Web Projects
+
+- **🕊️ [Damai Aceh Interaktif](https://github.com/musyarraf/damai-aceh-interaktif)** — Interactive learning web experience about the Helsinki MoU and Aceh's peace history: interactive timeline, learning activities, and evaluation quiz. 👉 [Live demo](https://musyarraf.github.io/damai-aceh-interaktif/)
+- **🗂️ Agenda Surat Web System** — Web-based official correspondence (incoming/outgoing mail) management system built during my internship (KKP) at **BPKA Aceh**, using PHP and MySQL. *(Code coming soon)*
+
+### 🤖 Bots & Tools
+
+- **🕌 [Bot Jadwal Sholat](https://github.com/musyarraf/bot-jadwal-sholat)** — Telegram prayer-times bot for Indonesian cities: Kemenag calculation method, next-prayer countdown, and automatic reminders.
+- **📸 [Instagram Comment Scraper](https://github.com/musyarraf/instagram-comment-scraper)** — Python CLI tool that collects Instagram comments and threaded replies and exports them to CSV, JSON, and TXT for text analysis. Built to support my thesis dataset collection.
+
+---
+
+### 📚 All Repositories
+
+| Project | Description | Stack |
+|---|---|---|
+| [tahsinku-web](https://github.com/musyarraf/tahsinku-web) | Qur'an companion PWA — [live](https://musyarraf.github.io/tahsinku-web/) | HTML · JavaScript · PWA |
+| [tahsinku](https://github.com/musyarraf/tahsinku) | Qur'an companion Telegram bot with AI recitation correction | Python · Whisper |
+| [acehnese-sentiment-analysis](https://github.com/musyarraf/acehnese-sentiment-analysis) | Thesis — cross-domain sentiment analysis, NusaBERT | NLP · Transformers |
+| [damai-aceh-interaktif](https://github.com/musyarraf/damai-aceh-interaktif) | Interactive Aceh peace-history learning web — [live](https://musyarraf.github.io/damai-aceh-interaktif/) | HTML · JavaScript |
+| [bot-jadwal-sholat](https://github.com/musyarraf/bot-jadwal-sholat) | Telegram prayer-times bot (Kemenag method) | Python |
+| [instagram-comment-scraper](https://github.com/musyarraf/instagram-comment-scraper) | Instagram comments → CSV/JSON/TXT | Python |
+| [clickbait-headline-classification](https://github.com/musyarraf/clickbait-headline-classification) | Clickbait headline detection notebook | TensorFlow · scikit-learn |
+| [font-recognition](https://github.com/musyarraf/font-recognition) | Typeface recognition from images | OpenCV · scikit-learn |
 
 ### 🌱 Currently
 
 - 📚 Finishing my thesis on Acehnese sentiment analysis
+- 🕌 Growing TahsinKu — deeper tajwid-level AI feedback and memorization scheduling
 - 🤖 Exploring transformer models for Indonesian regional languages
 - 🌐 Building accessible, educational web experiences
 
