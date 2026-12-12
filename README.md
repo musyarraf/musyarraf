@@ -71,6 +71,7 @@ Transformers (BERT) · TF-IDF · Sentiment Analysis · Text Classification
 - **🔤 [Font Recognition](https://github.com/musyarraf/font-recognition)** — Machine-learning notebook recognizing typefaces from images with OpenCV and scikit-learn.
 - **🕌 [Bot Jadwal Sholat](https://github.com/musyarraf/bot-jadwal-sholat)** — A Telegram bot showing daily prayer times for Indonesian cities with the Kemenag calculation method, next-prayer countdown, and reminders.
 - **🕌 [TahsinKu](https://github.com/musyarraf/tahsinku)** — A Telegram bot for reading, listening to, and practicing Qur'an recitation, with murottal from Mishary Rashid Alafasy and Abdurrahman as-Sudais, daily verses, duas, and voice-note recitation practice.
+- **📱 [TahsinKu Web](https://github.com/musyarraf/tahsinku-web)** — The installable PWA version: read all 114 surahs with Kemenag translation, murottal, recitation practice, prayer times, and khatam tracker. [🌐 Live demo](https://musyarraf.github.io/tahsinku-web/)
 - **🗂️ Agenda Surat Web System** — A web-based official correspondence (incoming/outgoing mail) management system built during my internship at BPKA Aceh, using PHP and MySQL.
 
 ### 🌱 Currently
