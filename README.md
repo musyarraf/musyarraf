@@ -42,7 +42,8 @@ Beyond research, I build practical web applications and enjoy turning data into 
 
 - **🧠 Cross-Domain Sentiment Analysis of Acehnese Instagram Comments** — Thesis research comparing Logistic Regression, Multinomial Naive Bayes, and NusaBERT, trained on the NusaX-Senti dataset and evaluated on real Instagram comments about Hari Damai Aceh.
 - **🗂️ Agenda Surat Web System** — A web-based official correspondence (incoming/outgoing mail) management system built during my internship at BPKA Aceh, using PHP and MySQL.
-- **🕊️ Damai Aceh Interaktif** — An interactive learning web experience about the Helsinki MoU and Aceh's peace history, with a timeline, activities, and evaluation quiz.
+- **🕊️ [Damai Aceh Interaktif](https://github.com/musyarraf/damai-aceh-interaktif)** — An interactive learning web experience about the Helsinki MoU and Aceh's peace history, with a timeline, activities, and evaluation quiz. [Live demo](https://musyarraf.github.io/damai-aceh-interaktif/).
+- **📸 [Instagram Comment Scraper](https://github.com/musyarraf/instagram-comment-scraper)** — A Python CLI tool that collects Instagram comments and threaded replies and exports them to CSV, JSON, and TXT for text analysis.
 - **📓 Artificial Intelligence Coursework** — Jupyter notebooks from my AI courses covering machine learning fundamentals and face verification with DeepFace.
 
 ### Currently
